@@ -22,7 +22,7 @@ About Me:
 
 💬 Ask me about **Python, Java, DSA, Machine Learning, FastAPI, Flask, and LLMs.**
 
-⚡ **Fun fact:** I love transforming real-world problems into intelligent AI solutions.
+⚡ **Fun fact:** I love transforming real-world problems into fun intelligent AI solutions.
 
   </td>
   <td width="40%">
